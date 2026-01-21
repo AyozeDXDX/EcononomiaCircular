@@ -17,3 +17,5 @@ app.get('/api/questions', (req, res) => {
 app.listen(port, () => {
     console.log(`API escuchando en puerto ${port}`);
 });
+
+module.exports = app;
