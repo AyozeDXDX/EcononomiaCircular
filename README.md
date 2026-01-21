@@ -6,7 +6,7 @@ Bienvenido a la documentación de la API de Preguntas sobre Economía Circular. 
 
 La API se encuentra desplegada y accesible públicamente en la siguiente URL:
 
-> **URL Base:** `https://[TU_URL_DE_VERCEL_AQUI]/api/questions`
+> **URL Base:** `https://econonomia-circular.vercel.app/api/questions`
 
 ## Características Técnicas
 
@@ -21,7 +21,7 @@ Puedes obtener las preguntas realizando una petición `GET` al endpoint principa
 ### Ejemplo de uso (JavaScript / Fetch):
 
 ```javascript
-fetch('https://[TU_URL_DE_VERCEL_AQUI]/api/questions')
+fetch('https://econonomia-circular.vercel.app/api/questions')
   .then(response => response.json())
   .then(data => {
     console.log("Preguntas recibidas:", data);
